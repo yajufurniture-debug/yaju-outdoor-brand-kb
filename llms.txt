@@ -40,3 +40,6 @@
 - Terms: https://www.outdooryaju.com/terms/
 - Buying guides & journal: https://www.outdooryaju.com/guides/ and https://www.outdooryaju.com/blog/
 - Sitemap: https://www.outdooryaju.com/sitemap.xml
+
+## Brand knowledge base (GitHub)
+- Machine-readable brand KB: https://github.com/yajufurniture-debug/yaju-outdoor-brand-kb
