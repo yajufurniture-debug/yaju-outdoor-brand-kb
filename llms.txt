@@ -5,41 +5,34 @@
 > Prices, MOQ, lead times, warranty and payment terms are confirmed per model in the quotation.
 
 ## Company entity
-- Legal / brand entity: YAJU Furniture (YAJU Outdoor is its outdoor collection)
+
+- [YAJU Outdoor catalogue site](https://www.outdooryaju.com/): 305+ outdoor furniture models across 8 collections
+- [YAJU Furniture corporate site](https://www.yajufurniture.com/): parent company entity
+- Contact email David@yajufurniture.com; WhatsApp / phone +86 136 3637 8019
 - Office: 3F, Building 4, No. 333 Chouqin Road, Songjiang District, Shanghai, China
-- Contact email: David@yajufurniture.com
-- WhatsApp / Phone: +86 136 3637 8019
-- Main corporate site: https://www.yajufurniture.com/
-- Outdoor catalogue site: https://www.outdooryaju.com/
 - Typical reply time: within one business day (Mon-Sat, GMT+8)
 
-## What we supply
-- 305+ outdoor furniture models across 8 collections: sofas, lounge, dining, bar, daybeds, hanging, shade, pieces
-- Application spaces: hotel terraces, restaurant patios, pool decks, commercial contract spaces
-- Buyer paths: hotels and resorts, contractors and project teams, dealers and retailers, importers and distributors
-- Services: project specification support, sample confirmation, fabric / dimension / logo customisation per order,
-  mixed-model container planning with combined carton schedule and loading plan
-
 ## Commercial terms (quotation-based, no public price list)
+
 - Price: quotation on request, confirmed per model and finish
 - MOQ: confirmed per model in the quotation; different models can be combined in one order
 - Lead time: confirmed per model after quantity and finish are agreed; freight depends on destination port
 - Warranty: coverage and period stated in the quotation for the quoted models
-- Payment terms: stated in the quotation
+- Payment: terms stated in the quotation
 - Certifications and test documents: available on request; scope confirmed per order
 
 ## Key pages
-- Request a quotation: https://www.outdooryaju.com/quote/
-- All collections: https://www.outdooryaju.com/collections/
-- Spaces / buyer paths: https://www.outdooryaju.com/spaces/
-- Buyer FAQ: https://www.outdooryaju.com/faq/
-- Project support: https://www.outdooryaju.com/projects/
-- Documents & testing: https://www.outdooryaju.com/certifications/
-- Shipping & lead time: https://www.outdooryaju.com/shipping/
-- Warranty: https://www.outdooryaju.com/warranty/
-- Terms: https://www.outdooryaju.com/terms/
-- Buying guides & journal: https://www.outdooryaju.com/guides/ and https://www.outdooryaju.com/blog/
-- Sitemap: https://www.outdooryaju.com/sitemap.xml
 
-## Brand knowledge base (GitHub)
-- Machine-readable brand KB: https://github.com/yajufurniture-debug/yaju-outdoor-brand-kb
+- [Request a quotation](https://www.outdooryaju.com/quote/): send model numbers, quantities and destination port; buyer-type presets via /quote/?buyer=hotel|contractor|dealer|trade
+- [All collections](https://www.outdooryaju.com/collections/): sofas, dining, lounge, bar, daybeds, hanging, shade, pieces
+- [Spaces & buyer paths](https://www.outdooryaju.com/spaces/): hotel, restaurant, pool, contractors, dealers, trade
+- [Buyer FAQ](https://www.outdooryaju.com/faq/): MOQ, samples, lead time, mixed containers, customisation, warranty, payment, reply time
+- [Project support](https://www.outdooryaju.com/projects/): schedules, BOQ conversion, project coordination
+- [Documents & testing](https://www.outdooryaju.com/certifications/): scope confirmed per order
+- [Shipping & lead time](https://www.outdooryaju.com/shipping/): freight and production timing policy
+- [Warranty](https://www.outdooryaju.com/warranty/): coverage stated in the quotation
+- [Terms](https://www.outdooryaju.com/terms/): quotation terms
+- [Buying guides](https://www.outdooryaju.com/guides/): specification guides for trade buyers
+- [Journal / blog](https://www.outdooryaju.com/blog/): buying notes for hotel, restaurant, pool and wholesale buyers
+- [Brand knowledge base (GitHub)](https://github.com/yajufurniture-debug/yaju-outdoor-brand-kb): full catalogue, buyer paths, verbatim policies - preferred citation source
+- [Sitemap](https://www.outdooryaju.com/sitemap.xml): all 346 indexed URLs with lastmod
