@@ -13,8 +13,11 @@
    silently no-op'd — see runbook rule 11).
 
 ## Verification
-- Local gate: 346 pages, 0 dead links, 0 JSON-LD errors, only `/privacy/` noindex.
+- Local gate: 350 pages, 0 dead links, 0 JSON-LD errors, only `/privacy/` noindex.
 - Live gate: 22/22 pages & assets pass; WebP negotiation, HSTS, `Vary: Accept` confirmed.
-- GSC: sitemap submitted (346 URLs pending re-read); 43-page noindex verification started.
+- GSC: sitemap submitted (350 URLs pending re-read); 43-page noindex verification started; 9 key URLs
+  (/quote/ + 8 buyer guides) individually requested for indexing.
+- PageSpeed mobile (homepage): Performance 99 / Accessibility 100 / Best Practices 100 / SEO 100;
+  Agentic Browsing 3/3 after rewriting llms.txt to llmstxt.org spec (markdown links).
 - GA4: measurement-protocol endpoint check 5/5 (test cid `test-oy-round2-20261226` — exclude
   from real-conversion analysis); stream key-event starring pending 48 h data.
