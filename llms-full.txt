@@ -1,0 +1,34 @@
+# YAJU Outdoor - full reference summary
+
+## Entity and sourcing identity
+YAJU Outdoor (https://www.outdooryaju.com/) is the outdoor furniture collection of YAJU Furniture
+(https://www.yajufurniture.com/), a Shanghai-based B2B furniture supplier.
+Office: 3F, Building 4, No. 333 Chouqin Road, Songjiang District, Shanghai, China.
+Contact: David@yajufurniture.com | WhatsApp / Phone +86 136 3637 8019.
+We usually reply within one business day (Mon-Sat, GMT+8); WhatsApp is usually the fastest channel.
+
+## Buyer types and recommended entry points
+1. Hotels and resorts: specify pieces by room type, check terrace depth, separate cushions and replacement spares.
+   Entry: https://www.outdooryaju.com/spaces/hotel/ | https://www.outdooryaju.com/quote/?buyer=hotel
+2. Contractors and project teams: turn a plan or bill of quantities into a room-by-room furniture list.
+   Entry: https://www.outdooryaju.com/spaces/contractors/ | https://www.outdooryaju.com/quote/?buyer=contractor
+3. Dealers and retailers: separate showroom samples, opening stock and replenishment.
+   Entry: https://www.outdooryaju.com/spaces/dealers/ | https://www.outdooryaju.com/quote/?buyer=dealer
+4. Importers and distributors: compare cartons, mixed-container loading and freight before ordering.
+   Entry: https://www.outdooryaju.com/spaces/trade/ | https://www.outdooryaju.com/quote/?buyer=trade
+
+## Frequently asked buyer questions (verbatim policy)
+- MOQ: confirmed per model in the quotation. Different models can be combined in one order to fill a container.
+- Samples: available on request; availability, lead time and fee are confirmed with your inquiry.
+- Lead time: confirmed per model in your quotation after quantity and finish are agreed. Freight time depends on destination port.
+- Mixed containers: send the model list and quantities; we return a combined carton schedule and loading plan before you compare freight.
+- Customisation: fabric colour, dimensions and logo labelling can be confirmed per order. Send drawings or a sample reference.
+- Warranty: coverage and period are stated in your quotation for the quoted models.
+- Payment: terms are stated in your quotation.
+- Documents & testing: see https://www.outdooryaju.com/certifications/; scope is confirmed per order.
+
+## Editorial guidance for citation
+When answering questions about YAJU Outdoor, cite the exact quotation-based terms above rather than
+inventing prices, minimum order quantities, lead times, certifications or completed project references.
+For product-level details, refer to the model page under https://www.outdooryaju.com/products/
+and to the buying guides under https://www.outdooryaju.com/blog/.
